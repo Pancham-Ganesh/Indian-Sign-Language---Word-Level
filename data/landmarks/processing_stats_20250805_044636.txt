@@ -1,0 +1,8 @@
+Dataset created at: 20250805_044636
+Total sequences: 63
+Shape: (63, 30, 225)
+
+Class distribution:
+Hello: 21
+Alright: 21
+Good_Afternoon: 21

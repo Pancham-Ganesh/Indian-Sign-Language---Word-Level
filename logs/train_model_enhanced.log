@@ -1,0 +1,128 @@
+2025-08-05 03:36:04,107 - INFO - Loaded dataset: D:\ISL-new\src\..\data\landmarks\landmarks_20250805_021539.npz
+2025-08-05 03:36:04,111 - INFO - Total sequences: 42
+2025-08-05 03:36:04,111 - INFO - Classes available: ['Hello', 'Alright']
+2025-08-05 03:36:04,111 - INFO - Class distribution: {'Hello': 21, 'Alright': 21}
+2025-08-05 03:36:04,121 - INFO - 
+==================================================
+2025-08-05 03:36:04,122 - INFO - Starting K-Fold Cross Validation
+2025-08-05 03:36:04,122 - INFO - Training on 2 classes: ['Hello' 'Alright']
+2025-08-05 03:36:04,122 - INFO - 
+====== Fold 1/5 ======
+2025-08-05 03:36:37,032 - INFO - Fold 1 - Accuracy: 1.0000
+2025-08-05 03:36:37,033 - INFO - 
+====== Fold 2/5 ======
+2025-08-05 03:36:44,246 - INFO - Fold 2 - Accuracy: 1.0000
+2025-08-05 03:36:44,247 - INFO - 
+====== Fold 3/5 ======
+2025-08-05 03:36:51,523 - INFO - Fold 3 - Accuracy: 1.0000
+2025-08-05 03:36:51,523 - INFO - 
+====== Fold 4/5 ======
+2025-08-05 03:36:58,674 - INFO - Fold 4 - Accuracy: 1.0000
+2025-08-05 03:36:58,674 - INFO - 
+====== Fold 5/5 ======
+2025-08-05 03:37:05,911 - INFO - Fold 5 - Accuracy: 1.0000
+2025-08-05 03:37:05,912 - INFO - 
+=== Final Metrics ===
+2025-08-05 03:37:05,964 - INFO - Mean Accuracy: 1.0000 (±0.0000)
+2025-08-05 03:37:05,966 - INFO - 
+Training final model on all data...
+2025-08-05 03:37:32,952 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-08-05 03:37:33,181 - INFO - Model saved to: D:\ISL-new\src\..\data\sign_model_20250805_033732.h5
+2025-08-05 04:47:51,755 - INFO - Loaded dataset: D:\ISL-new\src\..\data\landmarks\landmarks_20250805_044636.npz
+2025-08-05 04:47:51,788 - INFO - Total sequences: 63
+2025-08-05 04:47:51,788 - INFO - Classes available: ['Hello', 'Alright', 'Good_Afternoon']
+2025-08-05 04:47:51,789 - INFO - Class distribution: {'Hello': 21, 'Alright': 21, 'Good_Afternoon': 21}
+2025-08-05 04:47:51,806 - INFO - 
+==================================================
+2025-08-05 04:47:51,806 - INFO - Starting K-Fold Cross Validation
+2025-08-05 04:47:51,806 - INFO - Training on 3 classes: ['Hello' 'Alright' 'Good_Afternoon']
+2025-08-05 04:47:51,818 - INFO - 
+====== Fold 1/5 ======
+2025-08-05 04:48:31,170 - INFO - Fold 1 - Accuracy: 1.0000
+2025-08-05 04:48:31,170 - INFO - 
+====== Fold 2/5 ======
+2025-08-05 04:48:39,927 - INFO - Fold 2 - Accuracy: 0.8750
+2025-08-05 04:48:39,927 - INFO - 
+====== Fold 3/5 ======
+2025-08-05 04:48:48,809 - INFO - Fold 3 - Accuracy: 0.8750
+2025-08-05 04:48:48,809 - INFO - 
+====== Fold 4/5 ======
+2025-08-05 04:48:57,687 - INFO - Fold 4 - Accuracy: 0.8750
+2025-08-05 04:48:57,687 - INFO - 
+====== Fold 5/5 ======
+2025-08-05 04:49:06,398 - INFO - Fold 5 - Accuracy: 0.7500
+2025-08-05 04:49:06,400 - INFO - 
+=== Final Metrics ===
+2025-08-05 04:49:06,400 - INFO - Mean Accuracy: 0.8750 (±0.0791)
+2025-08-05 04:49:06,403 - INFO - 
+Training final model on all data...
+2025-08-05 04:49:57,180 - ERROR - Error in training: name 'script_dir' is not defined
+Traceback (most recent call last):
+  File "D:\ISL-new\src\train_model.py", line 171, in <module>
+    versioned_model_path = os.path.join(script_dir, "..", "data", f"sign_model_{timestamp}.h5")
+                                        ^^^^^^^^^^
+NameError: name 'script_dir' is not defined
+2025-08-05 04:51:36,393 - INFO - Loaded dataset: D:\ISL-new\src\..\data\landmarks\landmarks_20250805_044636.npz
+2025-08-05 04:51:36,397 - INFO - Total sequences: 63
+2025-08-05 04:51:36,397 - INFO - Classes available: ['Hello', 'Alright', 'Good_Afternoon']
+2025-08-05 04:51:36,397 - INFO - Class distribution: {'Hello': 21, 'Alright': 21, 'Good_Afternoon': 21}
+2025-08-05 04:51:36,416 - INFO - 
+==================================================
+2025-08-05 04:51:36,417 - INFO - Starting K-Fold Cross Validation
+2025-08-05 04:51:36,422 - INFO - Training on 3 classes: ['Hello' 'Alright' 'Good_Afternoon']
+2025-08-05 04:51:36,422 - INFO - 
+====== Fold 1/5 ======
+2025-08-05 04:51:48,492 - INFO - Fold 1 - Accuracy: 1.0000
+2025-08-05 04:51:48,492 - INFO - 
+====== Fold 2/5 ======
+2025-08-05 04:51:57,245 - INFO - Fold 2 - Accuracy: 1.0000
+2025-08-05 04:51:57,246 - INFO - 
+====== Fold 3/5 ======
+2025-08-05 04:52:06,040 - INFO - Fold 3 - Accuracy: 0.0000
+2025-08-05 04:52:06,041 - INFO - 
+====== Fold 4/5 ======
+2025-08-05 04:52:14,704 - INFO - Fold 4 - Accuracy: 0.5000
+2025-08-05 04:52:14,704 - INFO - 
+====== Fold 5/5 ======
+2025-08-05 04:52:23,322 - INFO - Fold 5 - Accuracy: 1.0000
+2025-08-05 04:52:23,323 - INFO - 
+=== Final Metrics ===
+2025-08-05 04:52:23,323 - INFO - Mean Accuracy: 0.7000 (±0.4000)
+2025-08-05 04:52:23,326 - INFO - 
+Training final model on all data...
+2025-08-05 04:53:54,914 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-08-05 04:53:55,523 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-08-05 04:53:55,574 - INFO - Model saved to: D:\ISL-new\src\..\data\sign_model_20250805_045354.h5
+2025-08-05 04:53:55,575 - INFO - Latest model saved to: D:\ISL-new\src\..\data\sign_model_latest.h5
+2025-08-05 05:13:14,178 - INFO - Loaded dataset: D:\ISL-new\src\..\data\landmarks\landmarks_20250805_051248.npz
+2025-08-05 05:13:14,218 - INFO - Total sequences: 105
+2025-08-05 05:13:14,218 - INFO - Classes available: ['Hello', 'Alright', 'Good_Afternoon', 'How_are_you', 'Good_Morning']
+2025-08-05 05:13:14,218 - INFO - Class distribution: {'Hello': 21, 'Alright': 21, 'Good_Afternoon': 21, 'How_are_you': 21, 'Good_Morning': 21}
+2025-08-05 05:13:14,242 - INFO - 
+==================================================
+2025-08-05 05:13:14,242 - INFO - Starting K-Fold Cross Validation
+2025-08-05 05:13:14,242 - INFO - Training on 5 classes: ['Hello' 'Alright' 'Good_Afternoon' 'How_are_you' 'Good_Morning']
+2025-08-05 05:13:14,247 - INFO - 
+====== Fold 1/5 ======
+2025-08-05 05:13:41,952 - INFO - Fold 1 - Accuracy: 0.9375
+2025-08-05 05:13:41,952 - INFO - 
+====== Fold 2/5 ======
+2025-08-05 05:13:53,939 - INFO - Fold 2 - Accuracy: 0.3125
+2025-08-05 05:13:53,939 - INFO - 
+====== Fold 3/5 ======
+2025-08-05 05:14:05,950 - INFO - Fold 3 - Accuracy: 0.5625
+2025-08-05 05:14:05,951 - INFO - 
+====== Fold 4/5 ======
+2025-08-05 05:14:18,197 - INFO - Fold 4 - Accuracy: 0.2500
+2025-08-05 05:14:18,197 - INFO - 
+====== Fold 5/5 ======
+2025-08-05 05:14:32,058 - INFO - Fold 5 - Accuracy: 0.3750
+2025-08-05 05:14:32,060 - INFO - 
+=== Final Metrics ===
+2025-08-05 05:14:32,060 - INFO - Mean Accuracy: 0.4875 (±0.2481)
+2025-08-05 05:14:32,063 - INFO - 
+Training final model on all data...
+2025-08-05 05:17:40,915 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-08-05 05:17:41,554 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-08-05 05:17:41,596 - INFO - Model saved to: D:\ISL-new\src\..\data\sign_model_20250805_051740.h5
+2025-08-05 05:17:41,596 - INFO - Latest model saved to: D:\ISL-new\src\..\data\sign_model_latest.h5

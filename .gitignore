@@ -1,0 +1,59 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+env/
+*.env
+.venv/
+gesture_env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# VSCode settings
+.vscode/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+
+# PyInstaller
+*.spec
+
+
+# Data files
+*.sqlite3
+*.db
+*.pkl
+*.csv
+*.json
+
+# IDEs
+.idea/
+
+# TensorFlow checkpoints
+checkpoint/
+*.ckpt
+*.ckpt.*
+
+# Model files
+models/
+*.pb
+*.tflite
+
+# Misc
+*.bak
+*.tmp
+
+# Ignore specific folders in the data directory
+data/Alright/
+data/Good_Afternoon/
+data/Good_Morning/
+data/Hello/
+data/How_are_you/
